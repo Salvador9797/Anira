@@ -6,5 +6,12 @@
   "minAndroid": "8.0",
   "channel": "stable",
   "apk": "https://github.com/Salvador9797/Anira/releases/download/v0.13.30/Anira-0.13.30.apk",
-  "sha256": "787f1a632d2fedd62248b6e1a1c761a4583c0bc92a747b12cd67a5905624bf83"
+  "sha256": "787f1a632d2fedd62248b6e1a1c761a4583c0bc92a747b12cd67a5905624bf83",
+  "sources": {
+    "monoschinos": "https://monoschinos.st",
+    "jkanime": ["https://jkanime.org", "https://jkanime.net"],
+    "tioanime": "https://tioanime.com",
+    "animeav1Api": "https://animeav1.ahmedrangel.com/api",
+    "animeav1Web": "https://animeav1.com"
+  }
 }
