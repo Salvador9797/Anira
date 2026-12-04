@@ -1,12 +1,12 @@
 {
   "name": "Anira",
-  "version": "0.15.6",
-  "versionCode": 236,
+  "version": "0.15.14",
+  "versionCode": 244,
   "package": "app.anira.anime",
   "minAndroid": "8.0",
   "channel": "stable",
-  "apk": "https://github.com/Salvador9797/Anira/releases/download/v0.15.6/Anira-0.15.6.apk",
-  "sha256": "925404b37deacca405f6b409cf7f1e06e9e0ef8adcc40aa4417a8fa01c72c1b9",
+  "apk": "https://github.com/Salvador9797/Anira/releases/download/v0.15.14/Anira-0.15.14.apk",
+  "sha256": "cd28d6413750b9fb985fe0faa50c9ac50424772758aae15b6141b007935ec207",
   "sources": {
     "monoschinos": "https://monoschinos.st",
     "jkanime": ["https://jkanime.org", "https://jkanime.net"],
