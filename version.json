@@ -1,7 +1,7 @@
 {
   "name": "Anira",
-  "version": "0.15.14",
-  "versionCode": 244,
+  "version": "0.15.16",
+  "versionCode": 246,
   "package": "app.anira.anime",
   "minAndroid": "8.0",
   "channel": "stable",
@@ -13,5 +13,11 @@
     "tioanime": "https://tioanime.com",
     "animeav1Api": "https://animeav1.ahmedrangel.com/api",
     "animeav1Web": "https://animeav1.com"
+  },
+  "config": {
+    "ads": { "enabled": true, "displayCapMs": 10000, "recoveryEnabled": true, "recoveryGraceMs": 20000, "cadenceEvery": 2 },
+    "banner": { "id": "", "text": "", "url": "", "enabled": false },
+    "notice": { "id": "", "text": "", "enabled": false },
+    "catalog": { "doorOrder": ["av1", "jk", "tio"], "doors": { "jk": true, "tio": true, "afxSearch": true, "aaSearch": true }, "altPrimary": false }
   }
 }
