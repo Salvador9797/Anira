@@ -1,23 +1,54 @@
 {
   "name": "Anira",
-  "version": "0.15.96",
-  "versionCode": 326,
+  "version": "0.15.98",
+  "versionCode": 328,
   "package": "app.anira.anime",
   "minAndroid": "8.0",
   "channel": "stable",
-  "apk": "https://github.com/Salvador9797/Anira/releases/download/v0.15.96/Anira-0.15.96.apk",
-  "sha256": "e6867b38dde164eb3f9ff4034fe1fc10deb1bce83e378347cc26e07220c83f26",
+  "apk": "https://github.com/Salvador9797/Anira/releases/download/v0.15.98/Anira-0.15.98.apk",
+  "sha256": "011f87acd546bc899809e12d81e4fb4be8141add30886a0f2db8db6b0426d29b",
   "sources": {
     "monoschinos": "https://monoschinos.st",
-    "jkanime": ["https://jkanime.org", "https://jkanime.net"],
+    "jkanime": [
+      "https://jkanime.org",
+      "https://jkanime.net"
+    ],
     "tioanime": "https://tioanime.com",
     "animeav1Api": "https://animeav1.ahmedrangel.com/api",
     "animeav1Web": "https://animeav1.com"
   },
   "config": {
-    "ads": { "enabled": true, "displayCapMs": 10000, "recoveryEnabled": true, "recoveryGraceMs": 20000, "cadenceEvery": 2 },
-    "banner": { "id": "", "text": "", "url": "", "enabled": false },
-    "notice": { "id": "", "text": "", "enabled": false },
-    "catalog": { "doorOrder": ["av1", "jk", "tio"], "doors": { "jk": true, "tio": true, "afxSearch": true, "aaSearch": true }, "altPrimary": false }
+    "ads": {
+      "enabled": true,
+      "displayCapMs": 10000,
+      "recoveryEnabled": true,
+      "recoveryGraceMs": 20000,
+      "cadenceEvery": 2
+    },
+    "banner": {
+      "id": "",
+      "text": "",
+      "url": "",
+      "enabled": false
+    },
+    "notice": {
+      "id": "",
+      "text": "",
+      "enabled": false
+    },
+    "catalog": {
+      "doorOrder": [
+        "av1",
+        "jk",
+        "tio"
+      ],
+      "doors": {
+        "jk": true,
+        "tio": true,
+        "afxSearch": true,
+        "aaSearch": true
+      },
+      "altPrimary": false
+    }
   }
 }
