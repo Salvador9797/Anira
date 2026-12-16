@@ -1,3 +1,20 @@
+# Anira 0.15.96
+
+<p align="center">
+  <img src="https://github.com/Salvador9797/Anira/releases/download/v0.15.96/estilo-apertura.jpg" alt="Logotipo de Anira" width="240">
+</p>
+
+## 0.15.96 — Nuevo logotipo y salida del episodio en vertical
+
+- Al salir del episodio, la app vuelve siempre a vertical, sin quedarse en horizontal.
+- Nuevo logotipo de Anira.
+- Capturas actualizadas de la interfaz y sus estilos: apertura, inicio, novedades, ficha, episodios, descargas y reproductor.
+- Descarga: [Anira-0.15.96.apk](https://github.com/Salvador9797/Anira/releases/download/v0.15.96/Anira-0.15.96.apk)
+- SHA-256: `e6867b38dde164eb3f9ff4034fe1fc10deb1bce83e378347cc26e07220c83f26`
+- Versión Android: 0.15.96 (versionCode 326).
+
+## Historial anterior
+
 # Anira 0.13.30
 
 ## 0.13.30 — Reproducción más robusta y Android TV
