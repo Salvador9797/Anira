@@ -1,6 +1,7 @@
 <p align="center"><img src="https://github.com/Salvador9797/Anira/releases/download/v0.15.96/estilo-apertura.jpg" width="240" alt="Logotipo de Anira"></p>
 <h1 align="center">Anira</h1>
 <p align="center">Tu anime, sin fricción. · Android · Versión 0.15.96</p>
+<p align="center"><a href="LICENSE"><strong>Licencia propietaria</strong></a> · Todos los derechos reservados · Código fuente privado</p>
 
 ## Descargar
 
