@@ -23,7 +23,7 @@ Anira vuelve reconstruida desde cero como aplicación nativa de Android, con el 
 ## Qué incluye
 
 - **Inicio estilo Netflix:** héroe destacado, Top 10 real de la semana, «Continúa viendo», episodios recientes y recomendaciones «Porque viste…».
-- **4 fuentes con respaldo automático** (AnimeAV1, JKAnime, TioAnime y MonosChinos): si una falla al reproducir o descargar, Anira prueba la siguiente sin que hagas nada.
+- **Respaldo automático:** si una ruta falla al reproducir o descargar, Anira prueba la siguiente sin que hagas nada.
 - **Descarga de episodios** para ver sin conexión, con progreso real y reintentos.
 - **Calendario semanal** de estrenos navegable por géneros.
 - **Fichas completas:** temporadas agrupadas con sus episodios, animes similares y la portada de cada episodio cuando la fuente la ofrece.
