@@ -1,24 +1,24 @@
-<p align="center"><img src="https://github.com/Salvador9797/Anira/releases/download/v0.15.6/anira-icono.png" width="120" alt="Icono de Anira"></p>
+<p align="center"><img src="https://github.com/Salvador9797/Anira/releases/download/v0.15.96/estilo-apertura.jpg" width="240" alt="Logotipo de Anira"></p>
 <h1 align="center">Anira</h1>
-<p align="center">Tu anime, sin fricción. · Android · Versión 0.15.6</p>
+<p align="center">Tu anime, sin fricción. · Android · Versión 0.15.96</p>
 
 ## Descargar
 
-[**⬇️ Descargar Anira 0.15.6 para Android**](https://github.com/Salvador9797/Anira/releases/download/v0.15.6/Anira-0.15.6.apk)
+[**⬇️ Descargar Anira 0.15.96 para Android**](https://github.com/Salvador9797/Anira/releases/download/v0.15.96/Anira-0.15.96.apk)
 
-También puedes abrir la [página de versiones de Anira](https://github.com/Salvador9797/Anira/releases) y descargar el archivo `Anira-0.15.6.apk` desde **Assets**.
+También puedes abrir la [página de versiones de Anira](https://github.com/Salvador9797/Anira/releases) y descargar el archivo `Anira-0.15.96.apk` desde **Assets**.
 
 - Android 8.0 o posterior.
 - Paquete: `app.anira.anime`.
-- Versión: `0.15.6` · código `236`.
+- Versión: `0.15.96` · código `326`.
 - Instala encima de la versión anterior para conservar tus datos; no desinstales Anira para actualizar.
-- SHA-256: `925404b37deacca405f6b409cf7f1e06e9e0ef8adcc40aa4417a8fa01c72c1b9`.
+- SHA-256: `e6867b38dde164eb3f9ff4034fe1fc10deb1bce83e378347cc26e07220c83f26`.
 
 ## La nueva Anira
 
-Anira vuelve reconstruida desde cero como aplicación nativa de Android, con el diseño **ANIMEX**: negro cinematográfico y naranja, pensado para descubrir y ver anime sin fricción.
+Anira vuelve reconstruida desde cero como aplicación nativa de Android, con el diseño **ANIMEX**: negro cinematográfico y naranja, pensado para descubrir y ver anime sin fricción. La versión 0.15.96 presenta el nuevo logotipo de Anira y las capturas actualizadas de su interfaz; además, al salir del episodio, la app vuelve siempre a vertical.
 
-<img src="https://github.com/Salvador9797/Anira/releases/download/v0.15.6/estilo-portada.png" width="240" alt="Inicio de Anira"> <img src="https://github.com/Salvador9797/Anira/releases/download/v0.15.6/estilo-catalogo.png" width="240" alt="Catálogo de Anira"> <img src="https://github.com/Salvador9797/Anira/releases/download/v0.15.6/estilo-ficha.png" width="240" alt="Ficha de un anime"> <img src="https://github.com/Salvador9797/Anira/releases/download/v0.15.6/estilo-reproductor.png" width="420" alt="Reproductor de Anira">
+<img src="https://github.com/Salvador9797/Anira/releases/download/v0.15.96/estilo-inicio.jpg" width="240" alt="Inicio de Anira"> <img src="https://github.com/Salvador9797/Anira/releases/download/v0.15.96/estilo-novedades.jpg" width="240" alt="Novedades de Anira"> <img src="https://github.com/Salvador9797/Anira/releases/download/v0.15.96/estilo-ficha.jpg" width="240" alt="Ficha de un anime"> <img src="https://github.com/Salvador9797/Anira/releases/download/v0.15.96/estilo-episodios.jpg" width="240" alt="Episodios de Anira"> <img src="https://github.com/Salvador9797/Anira/releases/download/v0.15.96/estilo-descargas.jpg" width="240" alt="Descargas de Anira"> <img src="https://github.com/Salvador9797/Anira/releases/download/v0.15.96/estilo-apertura.jpg" width="240" alt="Apertura de Anira"> <img src="https://github.com/Salvador9797/Anira/releases/download/v0.15.96/estilo-reproductor.jpg" width="240" alt="Reproductor de Anira">
 
 ## Qué incluye
 
