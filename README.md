@@ -48,6 +48,10 @@ Pulsa el botón naranja de arriba o entra a la [última versión](https://github
 - SHA-256: `011f87acd546bc899809e12d81e4fb4be8141add30886a0f2db8db6b0426d29b`
 - ¿Ya tienes Anira? Instala encima de la versión anterior y conservas tus datos. No la desinstales para actualizar.
 
+## Comunidad
+
+Únete al [grupo de Telegram de Anira](https://t.me/+58oHld60rdNmYmRh): avisos de versiones, ayuda y conversación de anime en español. Es la comunidad propia de Anira.
+
 ## Instalar
 
 1. Descarga la APK desde el botón de esta página.
@@ -79,3 +83,5 @@ Sin cuenta, tus listas, historial, progreso y ajustes se guardan en tu dispositi
 - 🙌 No mandatory account
 
 **[⬇️ Download the latest Anira APK](https://github.com/Salvador9797/Anira/releases/latest)** — Android 8.0 or later. Install over the previous version to keep your data.
+
+**Community:** join the [Anira Telegram group](https://t.me/+58oHld60rdNmYmRh) for release news and help.
