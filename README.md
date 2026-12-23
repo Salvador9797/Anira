@@ -1,55 +1,81 @@
-<p align="center"><img src="https://github.com/Salvador9797/Anira/releases/download/v0.15.98/estilo-apertura.jpg" width="240" alt="Logotipo de Anira"></p>
+<p align="center">
+  <img src="https://github.com/Salvador9797/Anira/releases/download/v0.15.98/anira-icono.png" alt="Logotipo de Anira" width="180">
+</p>
+
 <h1 align="center">Anira</h1>
-<p align="center">Tu anime, sin fricción. · Android · Versión 0.15.98</p>
-<p align="center"><a href="LICENSE"><strong>Licencia propietaria</strong></a> · Todos los derechos reservados · Código fuente privado</p>
+
+<p align="center">
+  <strong>Anime en español para Android: audio latino y subtítulos en español.</strong><br>
+  Descubre, sigue y descarga tus episodios. Sin cuenta obligatoria.
+</p>
+
+<p align="center">
+  <a href="https://github.com/Salvador9797/Anira/releases/latest"><img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Descargar%20Anira-0.15.98%20para%20Android-ff7a00?style=for-the-badge" alt="Descargar Anira para Android"></a>
+  <a href="https://github.com/Salvador9797/Anira/releases"><img src="https://img.shields.io/github/downloads/Salvador9797/Anira/total?style=for-the-badge&label=Descargas&color=111111" alt="Descargas totales"></a>
+</p>
+
+<p align="center">
+  <img src="https://github.com/Salvador9797/Anira/releases/download/v0.15.98/estilo-inicio.jpg" alt="Inicio de Anira" width="200">
+  <img src="https://github.com/Salvador9797/Anira/releases/download/v0.15.98/estilo-novedades.jpg" alt="Novedades de Anira" width="200">
+  <img src="https://github.com/Salvador9797/Anira/releases/download/v0.15.98/estilo-ficha.jpg" alt="Ficha de un anime" width="200">
+  <img src="https://github.com/Salvador9797/Anira/releases/download/v0.15.98/estilo-episodios.jpg" alt="Episodios de Anira" width="200">
+</p>
+
+<p align="center">
+  <img src="https://github.com/Salvador9797/Anira/releases/download/v0.15.98/estilo-descargas.jpg" alt="Descargas de Anira" width="200">
+  <img src="https://github.com/Salvador9797/Anira/releases/download/v0.15.98/estilo-reproductor.jpg" alt="Reproductor de Anira" width="200">
+  <img src="https://github.com/Salvador9797/Anira/releases/download/v0.15.98/estilo-apertura.jpg" alt="Apertura de Anira" width="200">
+</p>
+
+## Por qué Anira
+
+- 🎙️ **Audio latino primero** y subtítulos en español, para ver sin leer todo el episodio.
+- 📺 **Continúa viendo:** retoma cada episodio justo donde lo dejaste.
+- ⬇️ **Descargas sin conexión:** guarda episodios y míralos donde no hay internet.
+- 🔥 **Inicio estilo Netflix:** destacado, Top 10 de la semana, episodios recientes y recomendaciones «Porque viste…».
+- 📅 **Calendario semanal** de estrenos y catálogo por géneros.
+- ❤️ **Favoritos y listas** con tu progreso, rachas y géneros favoritos.
+- ⏭️ **Reproductor completo:** pantalla completa, velocidad, calidad, imagen en imagen y salto de openings.
+- 📡 **Android TV y Chromecast:** del celular a la pantalla grande.
+- 🙌 **Sin cuenta obligatoria:** abre la app y mira. La cuenta es opcional y sincroniza tu progreso entre dispositivos.
 
 ## Descargar
 
-[**⬇️ Descargar Anira 0.15.98 para Android**](https://github.com/Salvador9797/Anira/releases/download/v0.15.98/Anira-0.15.98.apk)
+Pulsa el botón naranja de arriba o entra a la [última versión](https://github.com/Salvador9797/Anira/releases/latest) y descarga **`Anira-0.15.98.apk`** desde **Assets**.
 
-También puedes abrir la [página de versiones de Anira](https://github.com/Salvador9797/Anira/releases) y descargar el archivo `Anira-0.15.98.apk` desde **Assets**.
+- Android 8.0 o posterior · celular, tablet y Android TV.
+- Versión actual: `0.15.98` (código `328`) · Paquete: `app.anira.anime`
+- SHA-256: `011f87acd546bc899809e12d81e4fb4be8141add30886a0f2db8db6b0426d29b`
+- ¿Ya tienes Anira? Instala encima de la versión anterior y conservas tus datos. No la desinstales para actualizar.
 
-- Android 8.0 o posterior.
-- Paquete: `app.anira.anime`.
-- Versión: `0.15.98` · código `328`.
-- Instala encima de la versión anterior para conservar tus datos; no desinstales Anira para actualizar.
-- SHA-256: `011f87acd546bc899809e12d81e4fb4be8141add30886a0f2db8db6b0426d29b`.
+## Instalar
 
-## La nueva Anira
+1. Descarga la APK desde el botón de esta página.
+2. Ábrela en Android y permite la instalación desde ese origen si el sistema lo solicita.
+3. Abre Anira y elige tu anime. Nada más.
 
-Anira vuelve reconstruida desde cero como aplicación nativa de Android, con el diseño **ANIMEX**: negro cinematográfico y naranja, pensado para descubrir y ver anime sin fricción. La versión 0.15.98 corrige el gesto de atrás: jalar desde el borde solo sale de la ficha y vuelve al inicio, sin cerrar la aplicación.
+Si Android indica que la firma no coincide, no fuerces la instalación ni desinstales la versión anterior.
 
-<img src="https://github.com/Salvador9797/Anira/releases/download/v0.15.98/estilo-inicio.jpg" width="240" alt="Inicio de Anira"> <img src="https://github.com/Salvador9797/Anira/releases/download/v0.15.98/estilo-novedades.jpg" width="240" alt="Novedades de Anira"> <img src="https://github.com/Salvador9797/Anira/releases/download/v0.15.98/estilo-ficha.jpg" width="240" alt="Ficha de un anime"> <img src="https://github.com/Salvador9797/Anira/releases/download/v0.15.98/estilo-episodios.jpg" width="240" alt="Episodios de Anira"> <img src="https://github.com/Salvador9797/Anira/releases/download/v0.15.98/estilo-descargas.jpg" width="240" alt="Descargas de Anira"> <img src="https://github.com/Salvador9797/Anira/releases/download/v0.15.98/estilo-apertura.jpg" width="240" alt="Apertura de Anira"> <img src="https://github.com/Salvador9797/Anira/releases/download/v0.15.98/estilo-reproductor.jpg" width="240" alt="Reproductor de Anira">
+## Privacidad
 
-## Qué incluye
-
-- **Inicio estilo Netflix:** héroe destacado, Top 10 real de la semana, «Continúa viendo», episodios recientes y recomendaciones «Porque viste…».
-- **Respaldo automático:** si una ruta falla al reproducir o descargar, Anira prueba la siguiente sin que hagas nada.
-- **Descarga de episodios** para ver sin conexión, con progreso real y reintentos.
-- **Calendario semanal** de estrenos navegable por géneros.
-- **Fichas completas:** temporadas agrupadas con sus episodios, animes similares y la portada de cada episodio cuando la fuente la ofrece.
-- **Reproductor a pantalla completa:** subtítulos, velocidad, calidad, imagen en imagen y salto de openings.
-- **Cuenta opcional** — la misma de LectorNova —: sincroniza tu progreso, tus listas y tus estadísticas entre dispositivos. Sin cuenta también puedes usar la app.
-- **Perfil con tu actividad:** episodios vistos, rachas, géneros favoritos y tus listas.
-
-## Instalar o actualizar
-
-1. Descarga la APK desde el enlace de esta página.
-2. Ábrela en Android y permite la instalación desde el origen elegido si el sistema lo solicita.
-3. Si ya tienes Anira, instala encima de la versión anterior. No la desinstales: así conservas tus datos locales.
-
-La APK conserva el paquete y el certificado de firma oficial de la aplicación. Si Android indica que la firma no coincide, no fuerces la instalación ni desinstales la versión anterior; informa del mensaje.
-
-## Privacidad y permisos
-
-Sin cuenta, tus listas, historial, progreso y ajustes se guardan en tu dispositivo. Con cuenta, el progreso se sincroniza con el servidor de LectorNova para que lo recuperes en cualquier dispositivo. La aplicación consulta servicios externos para el catálogo, las imágenes, los horarios y la reproducción; esas fuentes reciben las solicitudes correspondientes y pueden cambiar o dejar de estar disponibles.
-
-Anira no aloja archivos de video ni garantiza que todos los títulos, capítulos, pistas, idiomas o resoluciones estén disponibles.
-
-## Código y contenido
-
-Este repositorio distribuye la APK oficial, las notas de cambios y el material de presentación. El código fuente se mantiene en un repositorio privado. No publiques contraseñas, tokens, claves de firma ni datos personales.
+Sin cuenta, tus listas, historial, progreso y ajustes se guardan en tu dispositivo. Con cuenta opcional, el progreso se sincroniza para recuperarlo en cualquier dispositivo. Anira no aloja archivos de video.
 
 ## Licencia
 
-**Software propietario · Todos los derechos reservados.** Se permite el uso personal gratuito y compartir la APK oficial sin modificar, con sus avisos. Consulta la [licencia completa](LICENSE) y los [avisos de terceros](THIRD_PARTY_NOTICES.md). Se respetan los permisos válidamente concedidos sobre copias anteriores.
+**Software propietario · Todos los derechos reservados.** Uso personal gratuito y compartir la APK oficial sin modificar, con sus avisos. Consulta la [licencia completa](LICENSE) y los [avisos de terceros](THIRD_PARTY_NOTICES.md). El código fuente se mantiene en un repositorio privado.
+
+---
+
+## Anira in English
+
+**Spanish-language anime for Android: Latin Spanish dubbing and Spanish subtitles.** Discover new episodes, keep watching where you left off, and download episodes to watch offline — no account required.
+
+- 🎙️ Latin Spanish audio first, Spanish subtitles
+- 📺 Continue watching, favorites and watchlists
+- ⬇️ Offline episode downloads
+- 📅 Weekly release calendar and genre catalog
+- ⏭️ Full player: speed, quality, picture-in-picture, skip openings
+- 📡 Android TV and Chromecast support
+- 🙌 No mandatory account
+
+**[⬇️ Download the latest Anira APK](https://github.com/Salvador9797/Anira/releases/latest)** — Android 8.0 or later. Install over the previous version to keep your data.
